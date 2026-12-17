@@ -16,6 +16,7 @@
       rel="stylesheet"
     />
     <link rel="stylesheet" href="styles.css" />
+    <script src="script.js" defer></script>
   </head>
   <body>
     <main class="poster-stage">
@@ -55,6 +56,17 @@
           <p class="poster-signoff">With love,<br /><em>Our family</em></p>
         </div>
 
+        <audio id="invite-music" src="music.mp3" loop preload="none"></audio>
+        <button
+          class="music-button"
+          id="music-toggle"
+          type="button"
+          aria-pressed="false"
+          aria-label="Play invitation music"
+        >
+          <span class="music-icon" aria-hidden="true">♫</span>
+          <span class="music-label">Play music</span>
+        </button>
       </article>
     </main>
   </body>

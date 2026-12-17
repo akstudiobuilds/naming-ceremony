@@ -471,6 +471,35 @@ body {
 
 .poster-signoff em { color: #1c4f88; font-size: 1.08rem; }
 
+.music-button {
+  position: absolute;
+  right: 7%;
+  bottom: 4.2%;
+  display: inline-flex;
+  min-height: 34px;
+  align-items: center;
+  justify-content: center;
+  gap: 7px;
+  padding: 0 12px;
+  border: 1px solid rgba(40, 103, 168, .78);
+  border-radius: 999px;
+  background: rgba(247, 251, 255, .9);
+  color: #214e80;
+  cursor: pointer;
+  font-size: .66rem;
+  box-shadow: 0 3px 12px rgba(27, 62, 104, .12);
+  transition: background .2s, color .2s, transform .2s;
+}
+
+.music-button:hover,
+.music-button:focus-visible { background: #2867a8; color: white; transform: translateY(-1px); }
+.music-icon { font-size: 1rem; }
+.music-button.is-playing .music-icon { animation: music-bob .7s ease-in-out infinite alternate; }
+
+@keyframes music-bob {
+  to { transform: translateY(-2px) rotate(12deg); }
+}
+
 @media (max-width: 420px) {
   .poster-content { right: 6%; left: 6%; }
   .poster-blessing { margin-bottom: 5px; }
@@ -479,4 +508,5 @@ body {
   .poster-actions { flex-direction: column; align-items: center; gap: 5px; margin-top: 8px; }
   .poster-button { min-height: 31px; }
   .poster-signoff { margin-top: 7px; }
+  .music-button { right: 5%; bottom: 3%; min-height: 30px; padding: 0 10px; font-size: .61rem; }
 }
